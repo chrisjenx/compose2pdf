@@ -16,9 +16,8 @@ compose2pdf is built against the latest stable Compose Multiplatform release, an
 <!-- BEGIN cmp-matrix -->
 | Compose Multiplatform | Kotlin | Status |
 |:----------------------|:-------|:-------|
-| 1.13.0-beta02 | 2.4.0 | CI tested |
-| **1.12.2** | 2.4.0 | CI tested (current) |
-| 1.11.1 | 2.4.0 | CI tested |
+| **1.13.0** | 2.5.0 | CI tested (current) |
+| 1.12.2 | 2.5.0 | CI tested |
 <!-- END cmp-matrix -->
 
 {: .note }
